@@ -265,12 +265,8 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div class="card f" style="margin-bottom:8px"><b>4.</b> Nearest neighbour: <b>1 control per treated firm</b>; keep common support</div>
 <div class="card f"><b>5.</b> Drop treated firms with no match or fewer than 2 observations</div></div>
 <div class="col">
-<div class="card f" style="margin-bottom:12px"><h3>Mahalanobis distance</h3>
-<div style="font:italic 24px serif;margin:6px 0">D = √[(x<sub>T</sub> − x<sub>C</sub>)′ Σ<sup>−1</sup> (x<sub>T</sub> − x<sub>C</sub>)]</div>
-<div class="sm">Like a straight-line distance, but rescaled by the spread and correlation of the variables, so euros of assets and TFP points are comparable.</div>
-<div class="sm"><b>Why these variables?</b> Productivity and size are the main determinants of exports (Melitz 2003; Bernard et al. 2007). Bank/credit variables are controlled for later, not matched on.</div>
-<div class="xs" style="margin-top:8px">A control can serve several treated firms, and a treated firm can be a control before it is treated.</div>
-<div class="card" style="margin-top:8px"><b>Balance check:</b> In the matched sample, all five normalized differences satisfy |Δ| &lt; 0.25—the Imbens &amp; Wooldridge (2009) rule of thumb for good balance.</div></div></div></div>
+<div class="card f" style="margin-top:8px"><b>Balance check:</b> In the matched sample, all five normalized differences satisfy |Δ| &lt; 0.25—the Imbens &amp; Wooldridge (2009) rule of thumb for good balance.</div>
+</div></div>
 </section>
 
 
@@ -304,8 +300,7 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div><span class="chip" style="background:var(--blu)"></span><b>β<sub>k</sub></b>: the effect we want; β<sub>−3</sub>, β<sub>−2</sub> are placebo tests</div>
 <div><span class="chip" style="background:var(--pur)"></span><b>Firm</b>: log assets, TFP</div>
 <div><span class="chip" style="background:var(--tea)"></span><b>Bank</b>: loan growth, equity/assets, loans/deposits, ROA (branch-weighted averages by locality)</div></div>
-<div class="col"><div class="card"><div class="xs" style="margin-bottom:4px">One illustrative firm, treated in 2014, mapped to the indices</div>
-<table style="font-size:16px"><tr><th>year t</th><th>2012</th><th>2013</th><th>2014</th><th>2015</th><th>2016</th><th>2018</th></tr><tr><td style="color:var(--org);font-weight:700">k</td><td>−2</td><td>−1</td><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><td style="color:var(--org);font-weight:700">D<sub>k</sub> = 1</td><td>D<sub>−2</sub></td><td>(base)</td><td>D<sub>0</sub></td><td>D<sub>1</sub></td><td>D<sub>2</sub></td><td>D<sub>4</sub></td></tr><tr><td style="color:var(--red);font-weight:700">Lost</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr></table></div></div></div>
+</div>
 <div class="row" style="margin-top:4px">
 <div class="card col sm" style="line-height:1.25;padding:6px 12px"><span class="chip" style="background:var(--grn)"></span><b>Firm FE γ<sub>ij</sub></b>: compares each firm with itself over time, removing fixed traits (size, industry, location, management quality).</div>
 <div class="card col sm" style="line-height:1.25;padding:6px 12px"><span class="chip" style="background:var(--brn)"></span><b>Year FE δ<sub>t</sub></b>: absorbs shocks common to firms in a year (e.g., global trade or exchange rates).</div>
@@ -319,7 +314,7 @@ table.ev-table .ev-coef sup{font-size:7px}
 <h2>Why plain TWFE is not enough here</h2><div class="sub">Equation 1 is the textbook specification, but treatment is staggered and effects vary</div>
 <div class="row"><div class="col">
 <div class="card f" style="margin-bottom:12px"><h3>The problem</h3><div class="sm">TWFE averages many two-group comparisons, some using <b>already-treated</b> localities as “controls”. When effects are dynamic (growing with k) or differ across firms, those comparisons are contaminated, and some get <b>negative weights</b>.</div></div>
-<div class="card f"><h3>Intuition</h3><div class="sm">City A is hit in 2014 and keeps getting worse. When City B is hit in 2015, TWFE uses A as a control, so A’s ongoing decline looks like normal behaviour and B’s effect looks <b>too small</b>, or even the wrong sign.</div></div></div>
+</div>
 <div class="col f"><div class="card" style="background:#fff4e5"><h3>Is it relevant here? Yes (Appendix E)</h3>
 <table><tr><th></th><th>Neg. weights</th><th>σ̂</th></tr><tr><td>Export dummy</td><td>−0.30</td><td>0.06</td></tr><tr><td>Exports</td><td>−0.25</td><td>0.25</td></tr></table>
 <div class="sm" style="margin-top:8px">σ̂ is the spread of treatment effects at which the TWFE coefficient and the true average effect could have opposite signs. 0.06 is not implausibly large.</div></div></div></div>
