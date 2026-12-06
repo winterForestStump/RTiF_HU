@@ -21,3 +21,7 @@ Borchert, L., De Haas, R., Kirschenmann, K., & Schultz, A. (2023). *Broken Relat
 Borchert, L., De Haas, R., Kirschenmann, K., & Schultz, A. (2026). “Broken Relationships: Derisking by Correspondent Banks and International Trade.” *The Review of Financial Studies*. Published online April 24, 2026.
 
 [Read the published paper](https://doi.org/10.1093/rfs/hhag045)
+
+## Acknowledgment
+
+GitHub Copilot was used in preparing this presentation.
