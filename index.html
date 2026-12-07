@@ -206,7 +206,7 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div class="card col f"><h3>(1) Banks with terminated correspondent banking relationships</h3><div class="sm"> Proprietory time-varying banks surveys about: BEPS III (CEO interviews) and 2019 EBRD. In total: 4 countries, 23 respondent banks</div></div>
 <div class="card col f"><h3>(2) Geo-coordinates of all branches of banks from (1)</h3><div class="sm">48,399 geocoded branches (hand-collected), plus bank financial data from Orbis BankFocus</div></div>
 <div class="card col f"><h3>(3) Export data of the firms that are geographically near the branches from (2)</h3><div class="sm">Dijk’s Orbis: location, industry, financials, yearly export revenue</div></div></div>
-<div class="card f" style="text-align:center;margin-bottom:14px">Link bank-level data to geo location of their branches -> match the info with firm level data</div>
+<div class="card f" style="text-align:center;margin-bottom:14px">Link bank-level data to geo location of their branches and match with firm level data</div>
 <div class="card f" style="text-align:center;margin-bottom:14px">Goal: Picture bank branches that surround each firm and identify at the local level the impact of the withdrawal of correspondent banks on firm exports</div>
 <div class="row" style="text-align:center">
 <div class="col f"><div class="big b">4</div><div class="sm">emerging countries: Bosnia &amp; Herz., Croatia, Hungary, Turkey</div></div>
@@ -353,7 +353,7 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div class="card" style="margin-bottom:10px"><h3>Linear country trends</h3><div class="sm">The estimator works in first differences. A straight-line trend in levels becomes a constant in differences, and country fixed effects remove it.</div></div>
 <div class="card" style="margin-bottom:10px"><h3>NP industry trends</h3><div class="sm">Switchers are compared only with not-yet-switchers in the <b>same industry</b>, then averaged. Each industry keeps a fully flexible time path.</div>
 <div style="font:italic 22px serif;margin-top:4px">β<sub>ℓ</sub> = Σ<sub>j</sub> w<sub>j</sub> · DiD<sub>ℓ,j</sub> <span style="font-style:normal;font-size:16px;color:var(--mut)">(j = industry)</span></div></div>
-<div class="card"><h3>Why only one set?</h3><div class="sm">dCdH allows one set of non-parametric trends. Appendix F (Table F3) re-runs the analysis with OLS and both industry × year and country × year fixed effects: similar results.</div></div></div></div>
+</div></div>
 <aside hidden>Click through the three steps: levels differ in slope, first differences turn slopes into constants, removing the country effect leaves the same treatment drop in both countries. Then the industry row and footnote 12. ~1.5 min.</aside>
 </section>
 
@@ -387,11 +387,15 @@ table.ev-table .ev-coef sup{font-size:7px}
 <!-- 16 ROBUSTNESS -->
 <section class="s" data-t="2">
 <h2>Robustness checks and extensions</h2>
-<div class="row" style="margin-bottom:14px"><div class="card col"><h3><button class="result-plot-toggle" id="matching-plot-open" type="button" aria-haspopup="dialog" aria-controls="matching-plot-overlay" aria-expanded="false">Firm–bank links (Orbis main bank)</button></h3><div class="sm">Same pattern. Export probability falls <b>5.1 pp</b> (vs. 3.8 pp locality-level), as expected for directly affected firms.</div></div>
-<div class="card col"><h3><button class="result-plot-toggle" id="continuous-plot-open" type="button" aria-haspopup="dialog" aria-controls="continuous-plot-overlay" aria-expanded="false">Continuous treatment</button></h3><div class="sm">One SD more cut relationships: <b>−2.1 pp</b> export probability immediately, <b>−23 pp</b> within 4 years.</div></div></div>
-<div class="row"><div class="card col"><h3>Spillovers within industries</h3><div class="sm">Direct effect with no other treated firm: <b>−11.2 pp</b> (exports −37.1%). Ignoring spillovers <b>underestimates</b> the direct effect.</div></div>
-<div class="card col"><h3>External validity: 17 countries</h3><div class="sm">Sector-level DiD around the June 2014 BNP fine: export growth <b>−8 pp</b> (pre-period mean 15%) and import growth <b>−24 pp</b> in high-withdrawal countries.</div></div></div>
-<div class="card" style="margin-top:14px;border-left:5px solid var(--blu)"><h3>Takeaway</h3><div class="sm">Across alternative exposure measures, the export decline persists. Directly exposed firms are hit harder, and spillovers imply locality-level estimates may understate the direct effect. Cross-country sector evidence is consistent, though it is not the same firm-level test.</div></div>
+<div class="row" style="margin-bottom:14px"><div class="card col f"><h3><button class="result-plot-toggle" id="matching-plot-open" type="button" aria-haspopup="dialog" aria-controls="matching-plot-overlay" aria-expanded="false">Firm–bank links (Orbis main bank)</button></h3><div class="sm">Same pattern. Export probability falls <b>5.1 pp</b> (vs. 3.8 pp locality-level), as expected for directly affected firms.</div></div>
+<div class="card col f"><h3><button class="result-plot-toggle" id="continuous-plot-open" type="button" aria-haspopup="dialog" aria-controls="continuous-plot-overlay" aria-expanded="false">Continuous treatment</button></h3><div class="sm">One SD more cut relationships: <b>−2.1 pp</b> export probability immediately, <b>−23 pp</b> within 4 years.</div></div></div>
+<div class="row"><div class="card col f"><h3>Spillovers within industries</h3><div class="sm">Direct effect with no other treated firm: <b>−11.2 pp</b> (exports −37.1%). Ignoring spillovers <b>underestimates</b> the direct effect.</div></div>
+<div class="card col f"><h3>External validity: 17 countries</h3><div class="sm">Sector-level DiD around the June 2014 BNP fine: export growth <b>−8 pp</b> (pre-period mean 15%) and import growth <b>−24 pp</b> in high-withdrawal countries.</div></div></div>
+<div class="card f" style="margin-top:14px;border-left:5px solid var(--blu)"><h3>Takeaway</h3><ul class="sm">
+<li>The export decline persists across alternative exposure measures.</li>
+<li>Directly exposed firms are hit harder; spillovers imply locality-level estimates may understate the direct effect.</li>
+<li>Cross-country sector evidence is consistent, though it is not the same firm-level test.</li>
+</ul></div>
 <div class="result-plot-overlay" id="matching-plot-overlay" role="dialog" aria-modal="true" aria-labelledby="matching-plot-title" hidden>
 <div class="outcome-plot-header"><h3 id="matching-plot-title">Firm–bank links (Orbis main bank)</h3><button class="outcome-plot-close" id="matching-plot-close" type="button" aria-label="Close plots">Close ×</button></div>
 <div class="result-plot-summary">Export probability falls <b>5.1 percentage points</b>, compared with <b>3.8 points</b> under locality-level exposure. Select a figure to view the event-study estimates.</div>
