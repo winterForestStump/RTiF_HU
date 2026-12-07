@@ -129,6 +129,8 @@ table.ev-table .ev-coef sup{font-size:7px}
 .result-plot-figure img{display:block;max-width:100%;max-height:430px;width:auto;height:auto;object-fit:contain}
 .result-plot-figure figcaption{font-size:14px;color:var(--mut);text-align:center;margin-top:4px}
 .result-plot-note{font-size:14px;color:var(--mut);text-align:center;margin-top:5px}
+.table3-preview{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.table3-preview img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 
 
 </style></head><body>
@@ -153,19 +155,19 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div style="display:flex;align-items:center;gap:4px;font-size:15px;text-align:center;margin:8px 0 12px"><div style="background:#fff;padding:7px 4px;border-radius:8px;flex:1">Exporter</div>→<div style="background:#fff;padding:7px 4px;border-radius:8px;flex:1">Local (respondent) bank</div>→<div style="background:#e7eefb;padding:7px 4px;border-radius:8px;flex:1.2;border:2px solid var(--blu)">Correspondent bank</div>→<div style="background:#fff;padding:7px 4px;border-radius:8px;flex:1">Importer’s bank/ Importer</div></div>
 <div class="xs"><b>Corresponding relationship:</b> one bank holds deposits from another bank.<br><b>International trading setting:</b> Correspondent bank provides international payments and services<br><b>De-risking:</b> restricting services or ending the link.<br></div></div>
 </div>
-<div class="card f"><h3>Why does it matter?</h3><ul class="sm"><li>Remains unclear how de-risking affects the real economy.</li><li>Do stricter regulations have unintended consequences?</li><li>Correspondent links are cut -> difficult to find alternative provider (due to high concentration) -> export firm's outputs suffer</li></ul></div>
+<div class="card f"><h3>Why does it matter?</h3><ul class="sm"><li>Remains unclear how de-risking affects the real economy.</li><li>Once a link is cut, a replacement is hard to find, because of market concentration</li></ul></div>
 </div>
 <div class="col">
 <div class="card f" style="height:100%"><h3>De-risking</h3>
 <ul class="sm"><li><b>New regulation:</b> e.g. Basel III</li><li><b>Stricter supervision:</b> AML/CFT, KYC</li><li><b>Strengthened risk management:</b> tighter credit / transaction limits</li><li><b>Efficiency:</b> shifting from low-risk/ low-margin to high-risk/ low-margin</li></ul>
-<div class="xs" style="margin:10px 0 5px">Most important reasons respondent banks gave (online survey y conducted together with EBRD’s Trade Facilitation Program of 91 banks across 28 countries):</div>
+<div class="xs" style="margin:10px 0 5px">Most important reasons respondent banks gave:</div>
 <div id="why"></div></div></div></div>
 </section>
 
 <!-- 3 LITERATURE -->
 <section class="s literature" data-t="1">
 <h2>Literature, contribution, main results</h2>
-<div class="card f" style="margin-top:12px;padding:10px 14px;background:#fff;border:1px solid var(--line)"><h3>Related literature</h3>
+<div class="card" style="margin-top:12px;padding:10px 14px;background:#fff;border:1px solid var(--line)"><h3>Related literature</h3>
 <div class="lit-groups">
 <div class="lit-group"><h4>Bank retrenchment</h4>
 <p><b>Milesi-Ferretti &amp; Tille (2011)</b> examine the sharp collapse in cross-border capital flows during the 2008 crisis.</p>
@@ -178,14 +180,15 @@ table.ev-table .ev-coef sup{font-size:7px}
 </div></div>
 <div class="card lit-contribution f" style="margin-top:8px;background:#fff;border:1px solid var(--line)"><h3>Contribution</h3>
 <ul class="lit-list">
-<li>First paper to analyse correspondent-banking shocks on firm outcomes: export probability, exports, turnover, employment</li>
-<li>New data: which banks lost which correspondents, when, and the exact location of their branches</li>
-<li>Focus on the role of correspondent banks in global trade</li></ul></div>
-<div class="card lit-headline f" style="margin-top:8px;background:#fff;border:1px solid var(--line)"><h3>Headline result</h3>
+<li><div class="sm">First paper to analyse correspondent-banking shocks on <b>firm-level outcomes</b>: export probability, exports, turnover, employment</div></li>
+<li><div class="sm">Using new data: which banks lost which correspondents, when, and the exact location of their branches</div></li>
+</ul></div>
+<div class="card lit-headline f" style="margin-top:8px;background:#fff;border:1px solid var(--line)"><h3>Headline results</h3>
+<div class="sm">When a bank serving firms in a locality loses a correspondent-banking relationship:</div>
 <ul class="lit-list">
-<li>Export firms are less likely to continue to export (lower export turnover)</li>
-<li>Domestic sales only partially offset the resulting export drop</li>
-<li>With some delay firms have to lay off workers</li>
+<li><div class="sm">Firms become less likely to export, and export sales fall.</div></li>
+<li><div class="sm">Domestic sales offset only part of the export decline.</div></li>
+<li><div class="sm">Employment declines with a delay.</div></li>
 </ul></div>
 </section>
 
@@ -197,43 +200,43 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div class="card col f"><h3>The core idea</h3><div class="sm">Compare firms in localities where a bank lost a correspondent with similar firms where none did, <b>before vs. after</b>.</div></div>
 <div class="card col f"><h3>The difficulty</h3><div class="sm">Localities lose relationships in <b>different years</b> (staggered), and effects grow over time, so standard two-way fixed effects can mislead.</div></div>
 <div class="card col f"><h3>The solution</h3><div class="sm">Matching + event-study DiD with the <b>de Chaisemartin–D’Haultfœuille</b> estimator, cross-checked with <b>Borusyak–Jaravel–Spiess</b>.</div></div></div>
+<div class="sm f">More time will be spent discussing de Chaisemartin esimator - staggered Diff-in-Diffs</div>
 </section>
 
 <!-- 5 DATA -->
 <section class="s" data-t="2">
 <h2>Datasets</h2><div class="sub">Identification strategy relies on joining three datasets</div>
 <div class="row" style="margin-bottom:14px">
-<div class="card col f"><h3>(1) Banks with terminated correspondent banking relationships</h3><div class="sm"> Proprietory time-varying banks surveys about: BEPS III (CEO interviews) and 2019 EBRD. In total: 4 countries, 23 respondent banks</div></div>
-<div class="card col f"><h3>(2) Geo-coordinates of all branches of banks from (1)</h3><div class="sm">48,399 geocoded branches (hand-collected), plus bank financial data from Orbis BankFocus</div></div>
-<div class="card col f"><h3>(3) Export data of the firms that are geographically near the branches from (2)</h3><div class="sm">Dijk’s Orbis: location, industry, financials, yearly export revenue</div></div></div>
+<div class="card col f"><h3>(1) Banks with terminated correspondent banking relationships</h3><div class="sm"> Proprietory surveys with CEOs (BEPS III and 2019 EBRD) of 23 respondent banks in 4 countries</div></div>
+<div class="card col f"><h3>(2) Geo-coordinates of all banks branches from (1)</h3><div class="sm">48,399 geocoded branches (scrapped or hand-collected), plus bank financial data from Orbis BankFocus</div></div>
+<div class="card col f"><h3>(3) Export data of the firms that are geographically near the branches from (2)</h3><div class="sm">Orbis DB: location, industry, financials, yearly export revenue</div></div></div>
 <div class="card f" style="text-align:center;margin-bottom:14px">Link bank-level data to geo location of their branches and match with firm level data</div>
 <div class="card f" style="text-align:center;margin-bottom:14px">Goal: Picture bank branches that surround each firm and identify at the local level the impact of the withdrawal of correspondent banks on firm exports</div>
 <div class="row" style="text-align:center">
 <div class="col f"><div class="big b">4</div><div class="sm">emerging countries: Bosnia &amp; Herz., Croatia, Hungary, Turkey</div></div>
-<div class="col f"><div class="big b">224,346</div><div class="sm">exporters, 857 localities (all)</div></div>
-<div class="col f"><div class="big b">23,751</div><div class="sm">firms in the matched sample, 706 localities</div></div>
+<div class="col f"><div class="big b">224,346</div><div class="sm">exporters, 857 localities in the full sample</div></div>
+<div class="col f"><div class="big b">23,751</div><div class="sm">firms, 706 localities in the matched sample</div></div>
 <div class="col f"><div class="big b">2011–20</div><div class="sm">annual data</div></div></div>
 </section>
 
 <!-- 6 TREATMENT -->
 <section class="s" data-t="2">
-<h2>Treatment is defined at the locality level</h2>
+<h2>Treatment is defined at the locality level (not for individual firms)</h2>
 <div class="row">
-<div class="col f"><div class="card" style="margin-bottom:12px"><span class="pill pr">Locality (City) A: treated</span>
+<div class="col"><div class="card" style="margin-bottom:12px"><span class="pill pr">Locality (City) A: treated</span>
 <div class="row" style="margin:10px 0"><div style="flex:1;background:#fbe4e5;border-radius:8px;padding:8px;text-align:center">Bank 1<br><span class="r sm">lost relationship</span></div><div style="flex:1;background:#fbe4e5;border-radius:8px;padding:8px;text-align:center">Bank 2<br><span class="r sm">lost relationship</span></div><div style="flex:1;background:#dff2e8;border-radius:8px;padding:8px;text-align:center">Bank 3<br><span class="g sm">unaffected</span></div></div>
 <div class="sm">All exporters here count as treated, even clients of Bank 3.</div></div>
 <div class="card"><span class="pill pg">Locality (City) B: control</span>
 <div class="row" style="margin:10px 0"><div style="flex:1;background:#dff2e8;border-radius:8px;padding:8px;text-align:center">Bank 4<br><span class="g sm">unaffected</span></div><div style="flex:1;background:#dff2e8;border-radius:8px;padding:8px;text-align:center">Bank 5<br><span class="g sm">unaffected</span></div></div>
 <div class="sm">Control <b>up to the event year</b>: it may be treated later.</div></div></div>
 <div class="col">
-<ul class="sm f">
+<ul class="sm">
 <li>A locality is <span class="r">treated</span> once at least one bank branch there loses a correspondent relationship</li>
-<li>The loss of banks’ correspondent bank relationships is an exogenous shock to firms’ access to trade finance services at the local level</li>
-<li>The estimate is a <b>local equilibrium effect</b>: effect of reduced correspondent availability in the locality: on customers of the <b>affected</b> bank and also <b>unaffected</b> bank in the locality</li>
+<li><b>Control localities</b> are <span class="g">not-yet-treated</span> at the comparison date; some may switch and become treated later.</li>
 <li>Timing is <b>staggered</b>: many localities switch in 2014, others later</li>
-<li><b>Control localities</b> are not-yet-treated at the comparison date; some may switch and become treated later.</li>
+<li>The loss of banks’ correspondent bank relationships is an exogenous shock to firms’ access to trade finance services at the <b>local</b> level</li>
+<li>The estimate is a <b>local equilibrium effect</b>: effect of reduced correspondent availability in the locality: on customers of the <b>affected</b> bank and also <b>unaffected</b> bank in the locality</li>
 </ul>
-<aside hidden>Stress: the unit of treatment is the locality, not the bank client. Explain why (no firm–bank link for most firms) and that this makes the estimate a local equilibrium effect. ~1.5 min.</aside>
 </div></div>
 </section>
 
@@ -259,11 +262,11 @@ table.ev-table .ev-coef sup{font-size:7px}
 <h2>Matching: pick comparable control firms</h2><div class="sub">Treatment is not random, so each treated firm gets a twin</div>
 <div class="row">
 <div class="col" style="flex:1.1">
-<div class="card f" style="margin-bottom:8px"><b>1.</b> Start from exporters that export in the pre-event year</div>
-<div class="card f" style="margin-bottom:8px"><b>2.</b> Keep only <b>same country and same industry</b></div>
+<div class="card f" style="margin-bottom:8px"><b>1.</b> Keep exporters that export in the pre-event year</div>
+<div class="card f" style="margin-bottom:8px"><b>2.</b> Keep same country and same industry</b></div>
 <div class="card f" style="margin-bottom:8px"><b>3.</b> Compute Mahalanobis distance on pre-event <b>exports, total assets, TFP</b></div>
-<div class="card f" style="margin-bottom:8px"><b>4.</b> Nearest neighbour: <b>1 control per treated firm</b>; keep common support</div>
-<div class="card f"><b>5.</b> Drop treated firms with no match or fewer than 2 observations</div></div>
+<div class="card f" style="margin-bottom:8px"><b>4.</b> Take nearest neighbour: <b>one control per treated firm</b>; keep common support</div>
+<div class="card f"><b>5.</b> Drop treated firms with no match or fewer than two observations</div></div>
 <div class="col">
 <div class="card f" style="margin-top:8px"><b>Balance check:</b> In the matched sample, all five normalized differences satisfy |Δ| &lt; 0.25—the Imbens &amp; Wooldridge (2009) rule of thumb for good balance.</div>
 </div></div>
@@ -272,21 +275,21 @@ table.ev-table .ev-coef sup{font-size:7px}
 
 <!-- 9 Identification -->
 <section class="s" data-t="2">
-<h2>Identification and evidence for parallel trends</h2><div class="sub">Can the post-shock gap between treated and control firms be read as the causal effect?</div>
+<h2>Identification and evidence for parallel trends</h2>
+<div class="large f">Can the post-shock gap between treated and control firms be read as the causal effect?</div>
+<div class="large f">Identifying assumption is parallel trends:</div>
 <div class="card f" style="margin-top:16px;background:#fff;border:1px solid var(--line)">
 <ul class="lit-list">
-<li>Levels may differ, <b>changes</b> are compared</li>
-<li>Without the shock, treated firms would have followed the control firms’ trend</li>
-<li>No randomness needed; pre-shock similarity only adds credibility</li>
-<li>Untestable, but following evidences exist</li>
+<li>Levels may differ, <b>changes</b> are compared: without the shock, treated firms would have followed the control firms’ trend</li>
+<li>No randomization is needed; and pre-shock similarity only adds credibility</li>
+<li>Following evidences exist:</li>
 </ul></div>
 <div class="row">
-<div class="col f"><div class="card" style="margin-bottom:12px"><h3>① No pre-trends (dCdH)</h3>
+<div class="col f"><div class="card" style="margin-bottom:12px"><h3>① No pre-trends (dCdH) before the event</h3>
 <table><tr><th>Placebo</th><th>t = −3</th><th>t = −2</th></tr><tr><td>Export dummy</td><td>−0.021 (0.018)</td><td>−0.018 (0.013)</td></tr><tr><td>Exports (log)</td><td>−0.084 (0.079)</td><td>−0.049 (0.049)</td></tr></table>
-<div class="xs">All insignificant and close to zero. Only t = −3, −2 are available: earlier periods have too few treated–control pairs (t = −4: 202 switchers).</div></div></div>
-<div class="col f"><div class="card"><h3>② Treatment is unrelated to locality traits (Table D1)</h3><div class="sm">Night-light intensity, number of firms, assets, TFP, turnover, employment, bank assets, credit concentration: Wald tests never reject “jointly unrelated”.</div></div></div>
+<div class="xs">All small and insignificant. Only t = −3, −2 are available: earlier periods have too few treated–control pairs (t = −4: 202 switchers).</div></div></div>
+<div class="col f"><div class="card"><h3>② Treatment is unrelated to observable locality characteristics (Table D1)</h3><div class="sm">Night-light intensity, number of firms, assets, TFP, turnover, employment, bank assets, credit concentration. Wald tests never reject that they jointly unrelated.</div></div></div>
 </div>
-<aside hidden>Two evidence types: (1) pre-event placebo coefficients, (2) treatment not predicted by locality traits. ~1 min.</aside>
 </section>
 
 <!-- 10 TWFE -->
@@ -295,7 +298,7 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div class="eq"><span style="color:var(--ink)"><b>Outcome</b><sub>ijt</sub></span> = <span style="display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-style:normal"><span style="font-size:15px">4</span><span style="font-size:40px">Σ</span><span style="font-size:14px">k=−3, k≠−1</span></span> <span style="color:var(--blu)">β<sub>k</sub></span> <span style="color:var(--org)">D<sub>k</sub></span> <span style="color:var(--red)">Lost<sub>jt</sub></span> + <span style="color:var(--pur)">β<sub>8</sub> Firm ctrl<sub>ijt</sub></span> + <span style="color:var(--tea)">β<sub>9</sub> Bank ctrl<sub>jt</sub></span> + <span style="color:var(--grn)">γ<sub>ij</sub></span> + <span style="color:var(--brn)">δ<sub>t</sub></span> + ε<sub>ijt</sub></div>
 <div class="row" style="margin-top:12px"><div class="col sm" style="line-height:1.55">
 <div><span class="chip" style="background:var(--ink)"></span><b>i, j, t</b>: firm, locality, year. Outcomes: export dummy, log exports, log turnover, log domestic turnover, log employees</div>
-<div><span class="chip" style="background:var(--org)"></span><b>D<sub>k</sub></b>: 1 when the year is k years from the event (k = −3, −2, 0…4)</div>
+<div><span class="chip" style="background:var(--org)"></span><b>D<sub>k</sub></b>: 1 when the year is k years from the event (k = −3, −2, 0…4), k = -1 left out as the base year</div>
 <div><span class="chip" style="background:var(--red)"></span><b>Lost<sub>jt</sub></b>: 1 if a branch in locality j lost a correspondent in t or earlier</div>
 <div><span class="chip" style="background:var(--blu)"></span><b>β<sub>k</sub></b>: the effect we want; β<sub>−3</sub>, β<sub>−2</sub> are placebo tests</div>
 <div><span class="chip" style="background:var(--pur)"></span><b>Firm</b>: log assets, TFP</div>
@@ -306,12 +309,16 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div class="card col sm" style="line-height:1.25;padding:6px 12px"><span class="chip" style="background:var(--brn)"></span><b>Year FE δ<sub>t</sub></b>: absorbs shocks common to firms in a year (e.g., global trade or exchange rates).</div>
 <div class="card col sm" style="line-height:1.25;padding:6px 12px"><span class="chip" style="background:var(--blu)"></span><b>What is left:</b> β<sub>k</sub> is the treated–control difference in changes; standard errors are clustered by locality.</div>
 </div>
-<aside hidden>Use the table to map a firm's year to k and D_k, noting k = −1 is the omitted base. Then explain γ as firm-specific fixed attributes, δ as common year shocks, and β_k as the treated-versus-control change left after these are absorbed. Standard errors are clustered by locality. ~2.5 min.</aside>
+<br>
+<div class="large f">But... the paper's main estimates use a different estimator, because...</div>
 </section>
 
 <!-- 11 TWFE PROBLEM -->
 <section class="s" data-t="1">
-<h2>Why plain TWFE is not enough here</h2><div class="sub">Equation 1 is the textbook specification, but treatment is staggered and effects vary</div>
+<h2>Why plain TWFE is not enough here</h2>
+<br>
+<div class='large'>... the treatment is staggered and effects vary</div>
+<br>
 <div class="row"><div class="col">
 <div class="card f" style="margin-bottom:12px"><h3>The problem</h3><div class="sm">TWFE averages many two-group comparisons, some using <b>already-treated</b> localities as “controls”. When effects are dynamic (growing with k) or differ across firms, those comparisons are contaminated, and some get <b>negative weights</b>.</div></div>
 </div>
@@ -344,17 +351,21 @@ table.ev-table .ev-coef sup{font-size:7px}
 <!-- 13 TREND CONTROLS -->
 <section class="s" data-t="2">
 <h2>Trends in the outcomes adjustments (two “trends” rows in Table 3)</h2>
-<div class="sub">Both rows are built into the dCdH estimator. They are not extra terms added to Equation 1.</div>
+<div class="sub">Both rows are built into the dCdH estimator</div>
 <div class="row"><div class="col" style="flex:1.3">
 <div class="ixc" style="margin-bottom:6px"><button class="ixb on" data-s="0">Levels</button><button class="ixb" data-s="1">First difference</button><button class="ixb" data-s="2">Remove country effect</button></div>
 <svg id="trs" viewBox="0 0 720 340" style="width:100%;height:auto"></svg>
 <div class="sm" id="trn"></div></div>
 <div class="col">
-<div class="card" style="margin-bottom:10px"><h3>Linear country trends</h3><div class="sm">The estimator works in first differences. A straight-line trend in levels becomes a constant in differences, and country fixed effects remove it.</div></div>
+<div class="card" style="margin-bottom:10px"><h3><button class="result-plot-toggle" id="linear-trends-open" type="button" aria-haspopup="dialog" aria-controls="linear-trends-overlay" aria-expanded="false">Linear country trends</button></h3><div class="sm">The estimator works in first differences. A straight-line trend in levels becomes a constant in differences, and country fixed effects remove it.</div></div>
 <div class="card" style="margin-bottom:10px"><h3>NP industry trends</h3><div class="sm">Switchers are compared only with not-yet-switchers in the <b>same industry</b>, then averaged. Each industry keeps a fully flexible time path.</div>
-<div style="font:italic 22px serif;margin-top:4px">β<sub>ℓ</sub> = Σ<sub>j</sub> w<sub>j</sub> · DiD<sub>ℓ,j</sub> <span style="font-style:normal;font-size:16px;color:var(--mut)">(j = industry)</span></div></div>
+</div>
 </div></div>
 <aside hidden>Click through the three steps: levels differ in slope, first differences turn slopes into constants, removing the country effect leaves the same treatment drop in both countries. Then the industry row and footnote 12. ~1.5 min.</aside>
+<div class="result-plot-overlay" id="linear-trends-overlay" role="dialog" aria-modal="true" aria-labelledby="linear-trends-title" hidden>
+<div class="outcome-plot-header"><h3 id="linear-trends-title">Table 3 — Linear country trends</h3><button class="outcome-plot-close" id="linear-trends-close" type="button" aria-label="Close Table 3">Close ×</button></div>
+<div class="table3-preview"><img src="assets/table-3-linear-country-trends.png" alt="Table 3 with event-study estimates and linear country trends"></div>
+</div>
 </section>
 
 <!-- Table 3 explorer slide -->
@@ -393,8 +404,8 @@ table.ev-table .ev-coef sup{font-size:7px}
 <div class="card col f"><h3>External validity: 17 countries</h3><div class="sm">Sector-level DiD around the June 2014 BNP fine: export growth <b>−8 pp</b> (pre-period mean 15%) and import growth <b>−24 pp</b> in high-withdrawal countries.</div></div></div>
 <div class="card f" style="margin-top:14px;border-left:5px solid var(--blu)"><h3>Takeaway</h3><ul class="sm">
 <li>The export decline persists across alternative exposure measures.</li>
-<li>Directly exposed firms are hit harder; spillovers imply locality-level estimates may understate the direct effect.</li>
-<li>Cross-country sector evidence is consistent, though it is not the same firm-level test.</li>
+<li>Directly exposed firms are hit harder</li>
+<li>Cross-country sector evidence is consistent</li>
 </ul></div>
 <div class="result-plot-overlay" id="matching-plot-overlay" role="dialog" aria-modal="true" aria-labelledby="matching-plot-title" hidden>
 <div class="outcome-plot-header"><h3 id="matching-plot-title">Firm–bank links (Orbis main bank)</h3><button class="outcome-plot-close" id="matching-plot-close" type="button" aria-label="Close plots">Close ×</button></div>
@@ -503,7 +514,7 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!overlay.hi
 function bindResultPlotDialog(openerId,overlayId,closeId){
 const opener=document.getElementById(openerId),overlay=document.getElementById(overlayId),close=document.getElementById(closeId);
 const tabs=overlay?[...overlay.querySelectorAll('.result-plot-tab')]:[],panels=overlay?[...overlay.querySelectorAll('.result-plot-figure')]:[];
-if(!opener||!overlay||!close||!tabs.length||tabs.length!==panels.length)throw new Error(`Result plot dialog ${overlayId} is incomplete`);
+if(!opener||!overlay||!close||tabs.length!==panels.length)throw new Error(`Result plot dialog ${overlayId} is incomplete`);
 const closePlots=()=>{overlay.hidden=true;opener.setAttribute('aria-expanded','false');opener.focus()};
 opener.addEventListener('click',event=>{event.stopPropagation();overlay.hidden=false;opener.setAttribute('aria-expanded','true');close.focus()});
 overlay.addEventListener('click',event=>event.stopPropagation());
@@ -519,6 +530,7 @@ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!overlay.hi
 }
 bindResultPlotDialog('matching-plot-open','matching-plot-overlay','matching-plot-close');
 bindResultPlotDialog('continuous-plot-open','continuous-plot-overlay','continuous-plot-close');
+bindResultPlotDialog('linear-trends-open','linear-trends-overlay','linear-trends-close');
 (()=>{const g=document.getElementById('grid');if(!g)return;const Y=[2014,2015,2016,2017],rows='ABCDE',sw=[2014,2015,2016,2017,9999];
 let h='<div></div>'+Y.map(y=>`<div class="h">${y}</div>`).join('');
 rows.split('').forEach((r,ri)=>{h+=`<div class="l">City ${r}</div>`;Y.forEach((y,yi)=>{const T=sw[ri]<=y;
